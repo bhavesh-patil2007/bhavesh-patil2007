@@ -11,7 +11,6 @@
 <a href="https://github.com/bhavesh-patil2007"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
  
 <br/>
-<img src="https://komarev.com/ghpvc/?username=bhavesh-patil2007&label=PROFILE+VIEWS&color=E62429&style=flat-square" alt="Profile views" />
 </div>
 ---
  
