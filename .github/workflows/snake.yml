@@ -1,3 +1,6 @@
+# Save this file as .github/workflows/snake.yml in your bhavesh-patil2007/bhavesh-patil2007 repo.
+# It builds the contribution snake every day and publishes it to the "output" branch.
+
 name: Generate Contribution Snake
 
 on:
