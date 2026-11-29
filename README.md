@@ -104,10 +104,8 @@
 </div>
 ---
  
-## 🏆 Trophies
  
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=bhavesh-patil2007&theme=onedark&no-frame=true&margin-w=15&column=4" alt="Trophies" />
 </div>
 ---
  
